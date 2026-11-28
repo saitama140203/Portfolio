@@ -52,8 +52,17 @@ const translations = {
             title: "Experience",
             jobs: [
                 {
+                    company: "Otani U.P.",
+                    period: "08/2026 – Present",
+                    role: "Machine Learning Engineer",
+                    location: "Da Nang, Vietnam",
+                    description:
+                        "Designing, training, and deploying machine learning models end-to-end. Building data and training pipelines, optimizing model inference for production, and setting up MLOps workflows for experiment tracking, model versioning, and monitoring.",
+                    url: "",
+                },
+                {
                     company: "ESTEC",
-                    period: "05/2026 – Present",
+                    period: "05/2026 – 08/2026",
                     role: "AI Engineer",
                     location: "Da Nang, Vietnam",
                     description:
@@ -166,8 +175,17 @@ const translations = {
             title: "Kinh nghiệm Làm việc",
             jobs: [
                 {
+                    company: "Otani U.P.",
+                    period: "08/2026 – Hiện tại",
+                    role: "Kỹ sư Học máy (MLE)",
+                    location: "Đà Nẵng, Việt Nam",
+                    description:
+                        "Thiết kế, huấn luyện và triển khai các mô hình học máy end-to-end. Xây dựng data pipeline và training pipeline, tối ưu hóa inference cho môi trường production, thiết lập quy trình MLOps để theo dõi thí nghiệm, quản lý phiên bản và giám sát mô hình.",
+                    url: "",
+                },
+                {
                     company: "ESTEC",
-                    period: "05/2026 – Hiện tại",
+                    period: "05/2026 – 08/2026",
                     role: "Kỹ sư AI",
                     location: "Đà Nẵng, Việt Nam",
                     description:
@@ -858,10 +876,10 @@ const Skills = () => {
 const Experience = () => {
     const { t } = useI18n();
 
-    const nodeColors = ["bg-green-500", "bg-yellow-500", "bg-blue-500", "bg-purple-500"];
-    const borderColors = ["border-l-green-500", "border-l-yellow-500", "border-l-blue-500", "border-l-purple-500"];
-    const glowColors = ["shadow-green-500/20", "shadow-yellow-500/20", "shadow-blue-500/20", "shadow-purple-500/20"];
-    const statusLabels = ["active", "completed", "completed", "completed"];
+    const nodeColors = ["bg-green-500", "bg-yellow-500", "bg-blue-500", "bg-purple-500", "bg-cyan-500"];
+    const borderColors = ["border-l-green-500", "border-l-yellow-500", "border-l-blue-500", "border-l-purple-500", "border-l-cyan-500"];
+    const glowColors = ["shadow-green-500/20", "shadow-yellow-500/20", "shadow-blue-500/20", "shadow-purple-500/20", "shadow-cyan-500/20"];
+    const statusLabels = ["active", "completed", "completed", "completed", "completed"];
 
     return (
         <section id="experience" className="py-24 px-6 container mx-auto relative">
